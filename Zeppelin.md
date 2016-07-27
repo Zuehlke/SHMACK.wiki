@@ -1,3 +1,6 @@
+# Opening Zeppelin
+> open-shmack-zeppelin.sh
+
 # First step
 ## Loading file
 Simply, use "wget" in order to load any file into Zeppelin using Spark, e.g.
