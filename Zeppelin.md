@@ -1,8 +1,8 @@
 # 00 Install Zeppelin
 ## Update Zeppelin Label
 
-HAPROXY_GROUP : external
-HAPROXY_0_PORT : 8083
+> HAPROXY_GROUP : external
+> HAPROXY_0_PORT : 8083
 
 # 00 Opening Zeppelin
 > open-shmack-zeppelin.sh
