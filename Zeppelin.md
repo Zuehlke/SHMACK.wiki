@@ -1,6 +1,6 @@
 # 00 Install Zeppelin
 ## Update Zeppelin Label
-Goto "Services" and click on "marathon" - a taskbar opens and there click on "Open Service" (blue Button). Afterwards select zeppelin click on "Configuration" tab. On the right hand side click on edit. 
+Go to "Services" and click on "marathon" - a taskbar opens and there click on "Open Service" (blue button). Afterwards select Zeppelin and click on the "Configuration" tab. On the right hand side click on "edit". 
 
 > HAPROXY_GROUP : external
 
