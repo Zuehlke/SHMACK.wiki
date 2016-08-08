@@ -1,6 +1,6 @@
 # 00 Install Zeppelin
-
-![](/home/shmack/Documents/zeppelin_labels.png)
+# Update Zeppelin Label
+ 
 
 # 00 Opening Zeppelin
 > open-shmack-zeppelin.sh
