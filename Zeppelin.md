@@ -1,6 +1,7 @@
 # 00 Install Zeppelin
 # Update Zeppelin Label
  
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
 
 # 00 Opening Zeppelin
 > open-shmack-zeppelin.sh
