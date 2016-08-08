@@ -10,7 +10,7 @@ Go to "Services" and click on "marathon" - a taskbar opens and there click on "O
 
 > HAPROXY_GROUP : external
 
-> HAPROXY_0_PORT : 8083
+> HAPROXY_0_PORT : 8082
 
 # 00 Opening Zeppelin
 > open-shmack-zeppelin.sh
