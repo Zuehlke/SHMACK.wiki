@@ -1,7 +1,7 @@
-# Opening Zeppelin
+# 00 Opening Zeppelin
 > open-shmack-zeppelin.sh
 
-# First step
+# 01 First step
 ## Loading file
 Simply, use "wget" in order to load any file into Zeppelin using Spark, e.g.
 
@@ -15,3 +15,5 @@ Shell commandos can be executed using the %sh formula, e.g.
 > ls -l  
 > mv bank-full.csv bank-full2.csv  
 > rm bank-full.csv  
+
+# 02 Data retrieval
